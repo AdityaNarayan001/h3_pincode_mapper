@@ -1,0 +1,6 @@
+.vscode/
+.DS_Store
+__pycache__/
+.venv/
+input_pincodes.csv
+pincode_with_h3.csv
